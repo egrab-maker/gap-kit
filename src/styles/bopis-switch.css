@@ -1,0 +1,45 @@
+/* =============================================================================
+ * COMPONENT — BOPIS SWITCH
+ * Store Pickup toggle with header, description, and store link
+ * ============================================================================= */
+
+.gap-bopis-switch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-m, 16px);
+  padding-bottom: var(--spacing-m, 16px);
+}
+
+.gap-bopis-switch-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-utk-s, 8px);
+}
+
+.gap-bopis-switch-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gap-bopis-switch-title {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-header-font-size, 16px);
+  font-weight: var(--font-weight-base-heavier, 400);
+  letter-spacing: var(--text-subhead-letter-spacing, 0.24px);
+  line-height: normal;
+  color: var(--color-type-copy, #000);
+}
+
+.gap-bopis-switch-description {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-subhead-font-size, 12px);
+  letter-spacing: var(--text-subhead-letter-spacing, 0.24px);
+  font-weight: var(--font-weight-base, 400);
+  line-height: normal;
+  color: var(--color-type-copy, #000);
+}
+
+.gap-bopis-switch-store {
+  font-size: var(--text-link-regular-font-size, 16px);
+}

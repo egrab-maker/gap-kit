@@ -1,0 +1,40 @@
+/* @stoovles/gap-kit — barrel stylesheet */
+
+/* Tokens */
+@import "./styles/tokens.css";
+
+/* Atoms */
+@import "./styles/button.css";
+@import "./styles/checkbox.css";
+@import "./styles/chip.css";
+@import "./styles/divider.css";
+@import "./styles/handle.css";
+@import "./styles/link.css";
+@import "./styles/price.css";
+@import "./styles/radio.css";
+@import "./styles/switch.css";
+@import "./styles/bopis-switch.css";
+@import "./styles/text-input.css";
+
+/* Components */
+@import "./styles/accordion.css";
+@import "./styles/breadcrumb.css";
+@import "./styles/dropdown.css";
+@import "./styles/notification.css";
+@import "./styles/pagination.css";
+@import "./styles/popover.css";
+@import "./styles/selector-swatch.css";
+@import "./styles/selector.css";
+@import "./styles/fulfillment.css";
+@import "./styles/range-slider.css";
+@import "./styles/price-filter.css";
+@import "./styles/tabs.css";
+
+/* Templates */
+@import "./styles/global-header.css";
+@import "./styles/global-footer.css";
+@import "./styles/search-input.css";
+@import "./styles/product-card.css";
+@import "./styles/hamburger-nav.css";
+@import "./styles/mega-nav.css";
+@import "./styles/filter-sort.css";

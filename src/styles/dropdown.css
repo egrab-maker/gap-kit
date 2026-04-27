@@ -1,0 +1,169 @@
+/* =============================================================================
+ * COMPONENT — DROPDOWN
+ * Custom select with floating label, menu overlay, and keyboard navigation
+ * ============================================================================= */
+
+.gap-dropdown {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.gap-dropdown-trigger {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-utk-l, 16px);
+  width: 100%;
+  height: 44px;
+  padding: var(--spacing-utk-s, 8px) var(--spacing-utk-l, 16px);
+  background-color: var(--color-background-default-white, #fff);
+  border: var(--border-width-1, 1px) solid
+    var(--dropdown-border-color, #595959);
+  border-radius: var(--border-radius-curved-m, 0px);
+  box-sizing: border-box;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  color: var(--color-type-primary, #000);
+  transition: border-color 0.15s ease, border-width 0.15s ease;
+}
+
+.gap-dropdown-value {
+  flex: 1 0 0;
+  min-width: 0;
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-input-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--font-letter-spacing-0, 0.32px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Empty state — label acts as placeholder */
+.gap-dropdown:not(.gap-dropdown--filled) .gap-dropdown-value {
+  color: var(--color-type-subtle, #757575);
+}
+
+.gap-dropdown-floating-label {
+  position: absolute;
+  top: -10px;
+  left: 12px;
+  padding: 0 var(--spacing-2xs, 4px);
+  background-color: var(--color-background-default-white, #fff);
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--font-size--2, 10px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--font-letter-spacing--2, 0.2px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.gap-dropdown-chevron {
+  flex-shrink: 0;
+  color: var(--color-type-primary, #000);
+  transition: transform 0.2s ease;
+}
+
+.gap-dropdown-chevron--up {
+  transform: rotate(180deg);
+}
+
+/* Open state */
+.gap-dropdown--open .gap-dropdown-trigger {
+  border-width: var(--dropdown-selected-border-width, 2px);
+  border-color: var(--dropdown-border-color, #595959);
+  padding: calc(var(--spacing-utk-s, 8px) - 1px)
+    calc(var(--spacing-utk-l, 16px) - 1px);
+}
+
+/* Error state */
+.gap-dropdown--error .gap-dropdown-trigger {
+  border-color: var(--color-border-error, #d00000);
+}
+
+.gap-dropdown--error.gap-dropdown--open .gap-dropdown-trigger {
+  border-width: var(--dropdown-selected-border-width, 2px);
+  border-color: var(--color-border-error, #d00000);
+  padding: calc(var(--spacing-utk-s, 8px) - 1px)
+    calc(var(--spacing-utk-l, 16px) - 1px);
+}
+
+.gap-dropdown--error .gap-dropdown-floating-label {
+  color: var(--color-type-error, #d00000);
+}
+
+/* Disabled state */
+.gap-dropdown--disabled .gap-dropdown-trigger {
+  background-color: var(--color-fill-disabled, #ededed);
+  border-color: var(--color-fill-disabled, #ededed);
+  cursor: not-allowed;
+}
+
+.gap-dropdown--disabled .gap-dropdown-value {
+  color: var(--color-type-subtle, #757575);
+}
+
+.gap-dropdown--disabled .gap-dropdown-floating-label {
+  color: var(--color-type-subtle, #757575);
+  background-color: var(--color-fill-disabled, #ededed);
+}
+
+.gap-dropdown--disabled .gap-dropdown-chevron {
+  color: var(--color-type-subtle, #757575);
+}
+
+/* Dropdown menu */
+.gap-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-background-default-white, #fff);
+  border-radius: 0 0 var(--border-radius-curved-m, 0px)
+    var(--border-radius-curved-m, 0px);
+  box-shadow: var(--drop-shadow-high-x, 2px) var(--drop-shadow-high-y, 4px)
+    var(--drop-shadow-high-blur, 8px) 0px var(--drop-shadow-color, rgba(0, 0, 0, 0.08));
+  overflow: auto;
+  max-height: 252px;
+}
+
+.gap-dropdown-option {
+  display: flex;
+  align-items: flex-start;
+  height: 42px;
+  padding: var(--spacing-utk-m, 12px) var(--spacing-utk-l, 16px);
+  box-sizing: border-box;
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-input-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--font-letter-spacing-0, 0.32px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  background-color: var(--color-background-default-white, #fff);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.gap-dropdown-option--active {
+  background-color: var(--color-gray-2, #e7e7e7);
+}
+
+.gap-dropdown-option--selected {
+  background-color: var(--dropdown-fill-selected, #031ba1);
+  color: var(--dropdown-font-color, #fff);
+}
+
+.gap-dropdown-option--selected.gap-dropdown-option--active {
+  background-color: var(--dropdown-filled-hover, #031ba1);
+}

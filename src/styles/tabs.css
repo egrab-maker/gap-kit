@@ -1,0 +1,55 @@
+/* =============================================================================
+ * COMPONENT — TABS
+ * Horizontal tab bar for switching between related views
+ * ============================================================================= */
+
+.gap-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-s, 8px);
+  align-items: flex-start;
+  width: 100%;
+}
+
+.gap-tabs-title {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-selector-header-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--text-selector-header-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+}
+
+.gap-tabs-bar {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.gap-tabs-tab {
+  flex: 1 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-utk-m, 12px);
+  background-color: var(--color-background-default-white, #fff);
+  border: none;
+  border-bottom: var(--border-width-1, 1px) solid
+    var(--tabs-border-color, #ededed);
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-selector-label-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--text-selector-label-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--tabs-font-color, #757575);
+  cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.gap-tabs-tab--selected {
+  border-bottom-width: var(--border-width-2, 2px);
+  border-bottom-color: var(--color-border-accent, #031ba1);
+  color: var(--color-type-accent, #000);
+}

@@ -1,0 +1,167 @@
+/* =============================================================================
+ * COMPONENT — BUTTON
+ * Variants: critical, primary, secondary
+ * States: default, hover, press/active, loading, disabled
+ * ============================================================================= */
+
+.gap-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--button-min-height, 44px);
+  padding: 0 var(--button-padding-horizontal, 48px);
+  border-radius: var(--button-border-radius, 0px);
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--button-font-size, 16px);
+  font-weight: var(--button-font-weight, 400);
+  letter-spacing: var(--button-letter-spacing, 0.32px);
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  box-sizing: border-box;
+}
+
+.gap-button--full-width {
+  width: 100%;
+}
+
+.gap-button:focus-visible {
+  outline: var(--border-width-2-focus, 2px) solid var(--color-border-accent, #031ba1);
+  outline-offset: 2px;
+}
+
+/* — Critical (filled blue, white text) — */
+
+.gap-button--critical {
+  background-color: var(--color-fill-accent, #031ba1);
+  color: var(--color-type-inverse, #fff);
+  border: none;
+}
+
+.gap-button--critical:hover:not(:disabled) {
+  background-color: var(--button-critical-hover-fill, #000);
+  color: var(--color-type-inverse, #fff);
+}
+
+.gap-button--critical:active:not(:disabled) {
+  background-color: var(--color-fill-accent, #031ba1);
+  color: var(--color-type-inverse, #fff);
+}
+
+.gap-button--critical:disabled {
+  background-color: var(--color-fill-disabled, #ededed);
+  color: var(--color-type-disabled, #ccc);
+  cursor: not-allowed;
+}
+
+/* — Primary (outlined, white bg, gray border) — */
+
+.gap-button--primary {
+  background-color: var(--button-primary-fill, #fff);
+  color: var(--button-primary-font, #000);
+  border: var(--button-primary-border-width, 2px) solid
+    var(--button-primary-border-color, #ccc);
+}
+
+.gap-button--primary:hover:not(:disabled) {
+  background-color: var(--button-primary-hover-fill, #031ba1);
+  color: var(--button-primary-hover-font, #fff);
+  border-color: var(--button-primary-pressed-border-color, #000);
+}
+
+.gap-button--primary:active:not(:disabled) {
+  background-color: var(--button-primary-pressed-fill, #fff);
+  color: var(--button-primary-pressed-font, #000);
+  border-color: var(--button-primary-pressed-border-color, #000);
+}
+
+.gap-button--primary:disabled {
+  background-color: var(--color-fill-default, #fff);
+  color: var(--color-type-disabled, #ccc);
+  border-color: var(--color-border-disabled, #ededed);
+  cursor: not-allowed;
+}
+
+/* — Secondary (filled black, white text) — */
+
+.gap-button--secondary {
+  background-color: var(--button-secondary-fill, #000);
+  color: var(--button-secondary-font, #fff);
+  border: var(--border-width-1, 1px) solid var(--button-secondary-border, #000);
+}
+
+.gap-button--secondary:hover:not(:disabled) {
+  background-color: var(--button-secondary-hover-fill, #031ba1);
+  color: var(--button-secondary-hover-font, #fff);
+  border-color: var(--button-secondary-hover-border, #031ba1);
+}
+
+.gap-button--secondary:active:not(:disabled) {
+  background-color: var(--button-secondary-hover-fill, #031ba1);
+  color: var(--button-secondary-font, #fff);
+  border-color: var(--button-secondary-hover-border, #031ba1);
+}
+
+.gap-button--secondary:disabled {
+  background-color: var(--button-secondary-disabled-fill, #ededed);
+  color: var(--button-secondary-disabled-font, #ccc);
+  border-color: var(--color-fill-disabled, #ededed);
+  cursor: not-allowed;
+}
+
+/* — Loading state — */
+
+.gap-button--loading {
+  pointer-events: none;
+}
+
+.gap-button-label {
+  display: inline-block;
+}
+
+.gap-button-loader {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 24px;
+}
+
+.gap-button-loader-dot {
+  display: block;
+  border-radius: 50%;
+  background-color: currentColor;
+  animation: gap-button-pulse 1.2s ease-in-out infinite;
+}
+
+.gap-button-loader-dot--1 {
+  width: 3px;
+  height: 3px;
+  animation-delay: 0s;
+}
+
+.gap-button-loader-dot--2 {
+  width: 4.5px;
+  height: 4.5px;
+  animation-delay: 0.15s;
+}
+
+.gap-button-loader-dot--3 {
+  width: 6px;
+  height: 6px;
+  animation-delay: 0.3s;
+}
+
+@keyframes gap-button-pulse {
+  0%, 80%, 100% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

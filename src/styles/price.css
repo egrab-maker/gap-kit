@@ -1,0 +1,65 @@
+/* =============================================================================
+ * COMPONENT — PRICE
+ * Layouts: inline, stacked  |  States: regular, sale (with optional range)
+ * ============================================================================= */
+
+.gap-price {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-price-small-font-size, 16px);
+  font-weight: var(--text-price-small-font-weight, 400);
+  letter-spacing: var(--text-price-small-letter-spacing, 0.32px);
+  line-height: normal;
+}
+
+.gap-price--inline {
+  flex-direction: row;
+  gap: var(--spacing-2xs, 4px);
+}
+
+.gap-price--stacked {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-2xs, 4px);
+}
+
+.gap-price-current {
+  color: var(--color-type-primary, #000);
+}
+
+.gap-price-original {
+  color: var(--product-price-strikethrough, #757575);
+  text-decoration: line-through;
+}
+
+.gap-price-details {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2xs, 4px);
+}
+
+.gap-price-discount {
+  color: var(--product-price-percent-off-font, #595959);
+  font-size: var(--text-price-percent-off-font-size, 16px);
+  font-weight: var(--text-price-percent-off-font-weight, 400);
+  letter-spacing: var(--text-price-percent-off-letter-spacing, 0.32px);
+}
+
+.gap-price-sale {
+  color: var(--color-type-sale, #e10000);
+}
+
+.gap-price-range {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--spacing-3xs, 2px);
+}
+
+.gap-price-range-separator {
+  color: var(--color-type-primary, #000);
+}
+
+.gap-price-range-end {
+  color: var(--color-type-primary, #000);
+}

@@ -1,0 +1,124 @@
+/* =============================================================================
+ * TEMPLATE — HAMBURGER NAVIGATION
+ * Mobile slide-out drawer with category navigation and utility links
+ * ============================================================================= */
+
+.gap-hamburger-nav {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: flex-start;
+}
+
+.gap-hamburger-nav-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-background-transparent-dark, rgba(29, 29, 29, 0.3));
+}
+
+.gap-hamburger-nav-panel {
+  position: relative;
+  z-index: 1;
+  width: 350px;
+  max-height: 100vh;
+  overflow-y: auto;
+  background-color: var(--color-background-default-white, #fff);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-utk-xl, 24px);
+}
+
+.gap-hamburger-nav-search {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-utk-s, 8px);
+  height: 44px;
+  margin: 0 var(--spacing-utk-l, 16px);
+  padding: 0 var(--spacing-utk-s, 8px);
+  border: var(--border-width-1, 1px) solid var(--color-border-gray, #ccc);
+  background-color: var(--color-fill-default-white, #fff);
+  box-sizing: border-box;
+}
+
+.gap-hamburger-nav-search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: var(--color-type-primary, #000);
+}
+
+.gap-hamburger-nav-search-input {
+  flex: 1 0 0;
+  border: none;
+  background: none;
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-text-input-text-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--font-letter-spacing-0, 0.28px);
+  color: var(--color-type-primary, #000);
+  outline: none;
+}
+
+.gap-hamburger-nav-search-input::placeholder {
+  color: var(--color-type-subtle, #757575);
+}
+
+.gap-hamburger-nav-search-input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.gap-hamburger-nav-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.gap-hamburger-nav-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.gap-hamburger-nav-section--secondary {
+  background-color: var(--link-subtle, #f7f7f7);
+  padding-bottom: var(--spacing-utk-xl, 24px);
+}
+
+.gap-hamburger-nav-row {
+  padding: var(--spacing-utk-xl, 24px) var(--spacing-utk-l, 16px) 0;
+}
+
+.gap-hamburger-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-hamburger-nav-nav-title-font-size, 16px);
+  font-weight: var(--text-hamburger-nav-nav-title-font-weight, 400);
+  letter-spacing: var(--text-hamburger-nav-nav-title-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  text-decoration: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.gap-hamburger-nav-close {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-utk-m, 12px) var(--spacing-utk-s, 8px);
+  border: none;
+  background: none;
+  color: #fff;
+  cursor: pointer;
+  align-self: flex-start;
+}

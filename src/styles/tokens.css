@@ -1,0 +1,894 @@
+/* =============================================================================
+ * @stoovles/gap-kit — Gap 1.0.0 Design Tokens
+ * Extracted from Fabric Theming Variables 1.0
+ * Source: figma.com/design/yl7oauvHXCR3p6xRvr38Q7
+ *
+ * Collections:
+ *   .00 Foundational (320 primitives)
+ *   Universal Toolkit (65 semantic tokens)
+ *   Branded Toolkit / Gap 1.0.0 (608 brand tokens)
+ *
+ * Gap 1.0.0 identity: Gap Sans · weight 400 · 0px radius · deep blue #031ba1
+ * ============================================================================= */
+
+:root {
+  /* ===========================================================================
+     TYPOGRAPHY
+     =========================================================================== */
+
+  /* Font Families */
+  --font-family-base: "Gap Sans", sans-serif;
+  --font-family-display: "Gap Sans", sans-serif;
+
+  /* Font Size Scale (semantic steps -2 through 8) */
+  --font-size--2: 10px;
+  --font-size--1: 12px;
+  --font-size-0: 16px;
+  --font-size-1: 18px;
+  --font-size-2: 20px;
+  --font-size-3: 24px;
+  --font-size-4: 32px;
+  --font-size-5: 40px;
+  --font-size-6: 60px;
+  --font-size-7: 90px;
+  --font-size-8: 120px;
+
+  /* Font Weights */
+  --font-weight-base: 400;
+  --font-weight-base-heavier: 400;
+  --font-weight-display: 400;
+  --font-weight-display-heavier: 400;
+
+  /* Font Letter Spacing Scale (semantic steps -2 through 8) */
+  --font-letter-spacing--2: 0.2px;
+  --font-letter-spacing--1: 0.24px;
+  --font-letter-spacing-0: 0.32px;
+  --font-letter-spacing-1: 0.36px;
+  --font-letter-spacing-2: 0.2px;
+  --font-letter-spacing-3: 0px;
+  --font-letter-spacing-4: 0px;
+  --font-letter-spacing-5: 0px;
+  --font-letter-spacing-6: -1.2px;
+  --font-letter-spacing-7: 0px;
+  --font-letter-spacing-8: 0px;
+  --font-letter-spacing-base: 0.02px;
+  --font-letter-spacing-display: 0px;
+
+  /* ===========================================================================
+     COLOR — SEMANTIC TYPE
+     =========================================================================== */
+
+  --color-type-primary: #000000;
+  --color-type-secondary: #757575;
+  --color-type-accent: #000000;
+  --color-type-neutral: #000000;
+  --color-type-subtle: #757575;
+  --color-type-link: #031ba1;
+  --color-type-disabled: #cccccc;
+  --color-type-visited: #757575;
+  --color-type-copy: #000000;
+  --color-type-inverse: #ffffff;
+  --color-type-sale: #e10000;
+  --color-type-success: #13560e;
+  --color-type-success-2: #068006;
+  --color-type-error: #d00000;
+  --color-type-warning: #e7a32e;
+  --color-type-informational: #5ca8fe;
+
+  /* ===========================================================================
+     COLOR — SEMANTIC BACKGROUND
+     =========================================================================== */
+
+  --color-background-dark: #000000;
+  --color-background-light: #ffffff;
+  --color-background-default: #ffffff;
+  --color-background-subtle: #ededed;
+  --color-background-transparent-dark: rgba(29, 29, 29, 0.3);
+  --color-background-info: #5ca8fe;
+  --color-background-success: #edf8ed;
+  --color-background-error: #fff9f9;
+  --color-background-warning: #fffbe3;
+
+  /* ===========================================================================
+     COLOR — SEMANTIC BORDER
+     =========================================================================== */
+
+  --color-border-default: #595959;
+  --color-border-accent: #031ba1;
+  --color-border-subtle: #cccccc;
+  --color-border-info: #000000;
+  --color-border-disabled: #ededed;
+  --color-border-hover: #000000;
+  --color-border-black: #000000;
+  --color-border-gray: #cccccc;
+  --color-border-inverse: #ffffff;
+  --color-border-success: #068006;
+  --color-border-error: #d00000;
+  --color-border-warning: #e7a32e;
+
+  /* ===========================================================================
+     COLOR — SEMANTIC FILL
+     =========================================================================== */
+
+  --color-fill-accent: #031ba1;
+  --color-fill-action: #000000;
+  --color-fill-dark: #595959;
+  --color-fill-subtle: #cccccc;
+  --color-fill-disabled: #ededed;
+  --color-fill-default: #ffffff;
+  --color-fill-black: #000000;
+  --color-fill-error: #d00000;
+  --color-fill-handle-hover: #757575;
+  --color-fill-image-overlay: rgba(0, 0, 0, 0.6);
+
+  /* ===========================================================================
+     COLOR — SEMANTIC ICON
+     =========================================================================== */
+
+  --color-icon-default: #000000;
+  --color-icon-base: #000000;
+  --color-icon-hover: #cccccc;
+  --color-icon-dark: #595959;
+  --color-icon-disabled: #999999;
+  --color-icon-subtle: #595959;
+  --color-icon-inverse: #ffffff;
+  --color-icon-info: #5ca8fe;
+  --color-icon-success: #068006;
+  --color-icon-error: #d00000;
+  --color-icon-warning: #e7a32e;
+
+  /* ===========================================================================
+     COLOR — BRAND
+     =========================================================================== */
+
+  --color-brand: #031ba1;
+  --color-brand-secondary: #1a1a1a;
+  --color-brand-tertiary: #16a816;
+  --color-brand-black-glass: rgba(29, 29, 29, 0.3);
+  --color-brand-white-glass: rgba(231, 231, 231, 0.3);
+  --color-brand-red: #e10000;
+
+  /* ===========================================================================
+     COLOR — GRAY SCALE (Semantic 5-tier)
+     =========================================================================== */
+
+  --color-gray-1: #f3f3f3;
+  --color-gray-2: #ededed;
+  --color-gray-3: #999999;
+  --color-gray-4: #757575;
+  --color-gray-5: #595959;
+
+  /* ===========================================================================
+     COLOR — GRAY SCALE (Foundational primitives 100–1400)
+     =========================================================================== */
+
+  --color-gray-100: #f7f7f7;
+  --color-gray-200: #f2f2f2;
+  --color-gray-300: #e9e9e9;
+  --color-gray-350: #e5e5e5;
+  --color-gray-400: #e5e4e4;
+  --color-gray-500: #d9d9d9;
+  --color-gray-600: #cccccc;
+  --color-gray-650: #bfbfbf;
+  --color-gray-700: #afafaf;
+  --color-gray-800: #999999;
+  --color-gray-900: #757575;
+  --color-gray-1000: #666666;
+  --color-gray-1100: #5e5c5a;
+  --color-gray-1200: #333333;
+  --color-gray-1300: #262626;
+  --color-gray-1400: #0c0c0c;
+
+  /* ===========================================================================
+     COLOR — STATUS PRIMITIVES
+     =========================================================================== */
+
+  --color-red-100: #fff9f9;
+  --color-red-200: #d00000;
+  --color-orange-100: #fffbe3;
+  --color-orange-200: #e7a32e;
+  --color-green-100: #edf8ed;
+  --color-green-200: #068006;
+  --color-green-300: #13560e;
+  --color-blue-100: #5ca8fe;
+
+  /* ===========================================================================
+     COLOR — BLACK & WHITE
+     =========================================================================== */
+
+  --color-white: #ffffff;
+  --color-white-25: rgba(255, 255, 255, 0.25);
+  --color-white-30: rgba(255, 255, 255, 0.3);
+  --color-white-50: rgba(255, 255, 255, 0.5);
+  --color-white-80: rgba(255, 255, 255, 0.8);
+  --color-black: #000000;
+  --color-black-25: rgba(0, 0, 0, 0.25);
+  --color-black-30: rgba(0, 0, 0, 0.3);
+  --color-black-50: rgba(0, 0, 0, 0.5);
+  --color-black-60: rgba(0, 0, 0, 0.6);
+  --color-black-80: rgba(0, 0, 0, 0.8);
+
+  /* ===========================================================================
+     SPACING — BRANDED
+     =========================================================================== */
+
+  --spacing-xs: 4px;
+  --spacing-s: 8px;
+  --spacing-m: 16px;
+  --spacing-l: 24px;
+
+  /* ===========================================================================
+     SPACING — UNIVERSAL TOOLKIT SCALE
+     =========================================================================== */
+
+  --spacing-4xs: 0px;
+  --spacing-3xs: 2px;
+  --spacing-2xs: 4px;
+  --spacing-utk-xs: 6px;
+  --spacing-utk-s: 8px;
+  --spacing-utk-m: 12px;
+  --spacing-utk-l: 16px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 48px;
+  --spacing-4xl: 64px;
+
+  /* ===========================================================================
+     SPACING — FOUNDATIONAL PRIMITIVES
+     =========================================================================== */
+
+  --spacing-0: 0px;
+  --spacing-00625: 0.5px;
+  --spacing-0125: 1px;
+  --spacing-025: 2px;
+  --spacing-050: 4px;
+  --spacing-075: 6px;
+  --spacing-100: 8px;
+  --spacing-125: 10px;
+  --spacing-150: 12px;
+  --spacing-175: 14px;
+  --spacing-200: 16px;
+  --spacing-250: 20px;
+  --spacing-300: 24px;
+  --spacing-325: 26px;
+  --spacing-375: 30px;
+  --spacing-400: 32px;
+  --spacing-450: 34px;
+  --spacing-500: 40px;
+  --spacing-525: 42px;
+  --spacing-550: 44px;
+  --spacing-600: 48px;
+  --spacing-650: 56px;
+  --spacing-750: 60px;
+  --spacing-800: 64px;
+  --spacing-1000: 80px;
+
+  /* ===========================================================================
+     BORDER
+     =========================================================================== */
+
+  --border-radius-hard: 0px;
+  --border-radius-curved: 16px;
+  --border-radius-round: 999px;
+  --border-radius-curved-s: 0px;
+  --border-radius-curved-m: 0px;
+  --border-radius-curved-l: 0px;
+  --border-width-1: 1px;
+  --border-width-2: 2px;
+  --border-width-2-focus: 2px;
+
+  /* ===========================================================================
+     SHADOW
+     =========================================================================== */
+
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --shadow-fill: rgba(0, 0, 0, 0.3);
+  --shadow-high: 2px 4px 8px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 2px 3px 3px rgba(0, 0, 0, 0.3);
+  --shadow-low: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-pagination: 0px 2px 6px rgba(0, 0, 0, 0.1);
+
+  /* ===========================================================================
+     SCREEN SIZES
+     =========================================================================== */
+
+  --screen-max: 1920px;
+  --screen-min: 390px;
+
+  /* ===========================================================================
+     COMPONENT — BUTTON
+     =========================================================================== */
+
+  --button-border-radius: 0px;
+  --button-min-height: 44px;
+  --button-padding-horizontal: 48px;
+  --button-hover-border-width: 0px;
+
+  /* Button: Primary */
+  --button-primary-fill: #ffffff;
+  --button-primary-font: #000000;
+  --button-primary-icon: #000000;
+  --button-primary-border-color: #cccccc;
+  --button-primary-border-width: 2px;
+  --button-primary-hover-fill: #031ba1;
+  --button-primary-hover-font: #ffffff;
+  --button-primary-pressed-fill: #ffffff;
+  --button-primary-pressed-font: #000000;
+  --button-primary-pressed-border-color: #000000;
+
+  /* Button: Secondary */
+  --button-secondary-fill: #000000;
+  --button-secondary-font: #ffffff;
+  --button-secondary-border: #000000;
+  --button-secondary-hover-fill: #031ba1;
+  --button-secondary-hover-font: #ffffff;
+  --button-secondary-hover-border: #031ba1;
+  --button-secondary-hover-icon: #ffffff;
+  --button-secondary-disabled-fill: #ededed;
+  --button-secondary-disabled-font: #cccccc;
+
+  /* Button: Critical */
+  --button-critical-hover-fill: #000000;
+  --button-critical-caution-fill: #757575;
+  --button-critical-caution-fill-2: #e7a32e;
+
+  /* Button: Floating Action */
+  --button-floating-action-border-radius: 0px;
+  --button-floating-action-border-width: 0px;
+  --button-floating-action-primary-icon: #000000;
+  --button-floating-action-primary-icon-hover: #ffffff;
+  --button-floating-action-primary-pressed-fill: #ffffff;
+  --button-floating-action-secondary-icon: #000000;
+  --button-floating-action-secondary-icon-hover: #ffffff;
+
+  /* Button: Typography */
+  --button-font-size: 16px;
+  --button-font-weight: 400;
+  --button-letter-spacing: 0.32px;
+
+  /* ===========================================================================
+     COMPONENT — ACCORDION
+     =========================================================================== */
+
+  --accordion-border-default: #595959;
+  --accordion-border-subtle: #cccccc;
+  --accordion-font-size: 16px;
+
+  /* ===========================================================================
+     COMPONENT — BADGE
+     =========================================================================== */
+
+  --badge-border-radius: 0px;
+  --badge-fill: #ffffff;
+  --badge-font-color: #000000;
+  --badge-font-weight: 400;
+  --badge-padding-y: 4px;
+  --badge-padding-x: 4px;
+
+  /* ===========================================================================
+     COMPONENT — BREADCRUMB
+     =========================================================================== */
+
+  --breadcrumb-padding-horizontal: 0px;
+  --breadcrumb-font-color: #000000;
+  --breadcrumb-default: #031ba1;
+  --breadcrumb-hover: #031ba1;
+  --breadcrumb-visited: #757575;
+
+  /* ===========================================================================
+     COMPONENT — CHIPS
+     =========================================================================== */
+
+  --chips-border-color: rgba(231, 231, 231, 0.3);
+  --chips-hover-border: rgba(231, 231, 231, 0.3);
+  --chips-border-radius: 0px;
+  --chips-default: rgba(231, 231, 231, 0.3);
+  --chips-default-border-color: rgba(231, 231, 231, 0.3);
+  --chips-font-color: #031ba1;
+  --chips-link-color: #000000;
+  --chips-icon-color: #031ba1;
+  --chips-swatch-icon-color: #cccccc;
+  --chips-focused: #cccccc;
+  --chips-active: #afafaf;
+
+  /* ===========================================================================
+     COMPONENT — DIVIDER
+     =========================================================================== */
+
+  --divider-border-width: 2px;
+  --divider-color: #595959;
+
+  /* ===========================================================================
+     COMPONENT — DROPDOWN
+     =========================================================================== */
+
+  --dropdown-font-color: #ffffff;
+  --dropdown-border-width: 2px;
+  --dropdown-selected-border-width: 2px;
+  --dropdown-fill-selected: #031ba1;
+  --dropdown-filled-hover: #031ba1;
+  --dropdown-border-color: #595959;
+  --dropdown-default-font-color: #757575;
+
+  /* ===========================================================================
+     COMPONENT — LINK
+     =========================================================================== */
+
+  --link-subtle: #f7f7f7;
+  --link-hover: #031ba1;
+
+  /* ===========================================================================
+     COMPONENT — MODAL
+     =========================================================================== */
+
+  --modal-background: #ffffff;
+  --modal-border-radius: 0px;
+  --modal-header-font: #000000;
+  --modal-header-icon: #000000;
+
+  /* ===========================================================================
+     COMPONENT — SEARCH
+     =========================================================================== */
+
+  --search-input-background: rgba(231, 231, 231, 0.3);
+  --search-input-border-color: rgba(231, 231, 231, 0.3);
+  --search-input-border-width: 0px;
+  --search-text-color: #000000;
+  --search-section-header-color: #595959;
+  --search-cursor-color: #031ba1;
+  --search-cursor-border-width: 2px;
+
+  /* ===========================================================================
+     COMPONENT — SELECTOR (SIZE)
+     =========================================================================== */
+
+  --selector-border-radius: 0px;
+  --selector-size-available-default: #ffffff;
+  --selector-size-available-selected: #ffffff;
+  --selector-size-available-hover: #ffffff;
+  --selector-size-unavailable-default: #ffffff;
+  --selector-size-unavailable-disabled: #ededed;
+  --selector-size-unavailable-hover: #000000;
+  --selector-size-border-default: #cccccc;
+  --selector-size-border-selected: #000000;
+  --selector-size-border-disabled: #ededed;
+  --selector-size-border-hover: #000000;
+  --selector-size-border-width: 2px;
+  --selector-size-selected-border-width: 2px;
+  --selector-size-font-default: #000000;
+  --selector-size-font-selected: #000000;
+  --selector-size-font-disabled: #757575;
+  --selector-size-font-hover: #000000;
+  --selector-size-font-link: #031ba1;
+  --selector-size-font-size: 16px;
+  --selector-size-header-font-size: 16px;
+
+  /* ===========================================================================
+     COMPONENT — SELECTION INPUTS (CHECKBOX, RADIO)
+     =========================================================================== */
+
+  --selection-input-border: #000000;
+  --selection-input-border-accent: #000000;
+  --selection-input-border-disabled: #ededed;
+  --selection-input-border-selected: #000000;
+  --selection-input-fill: #ffffff;
+  --selection-input-selected-fill: #595959;
+  --selection-input-disabled-fill: #ededed;
+  --selection-input-checkbox-border-radius: 0px;
+
+  /* ===========================================================================
+     COMPONENT — SLIDER
+     =========================================================================== */
+
+  --slider-default-color: #595959;
+
+  /* ===========================================================================
+     COMPONENT — SWITCH
+     =========================================================================== */
+
+  --switch-subtle: #ededed;
+  --switch-action: #ededed;
+  --switch-border-radius: 999px;
+  --switch-handle-on-fill: #031ba1;
+  --switch-handle-off-fill: #757575;
+
+  /* ===========================================================================
+     COMPONENT — TABS
+     =========================================================================== */
+
+  --tabs-padding-horizontal: 20px;
+  --tabs-padding-vertical: 0px;
+  --tabs-border-width: 0px;
+  --tabs-selected-border-width: 1px;
+  --tabs-border-color: #ededed;
+  --tabs-font-color: #757575;
+
+  /* ===========================================================================
+     COMPONENT — TEXT INPUT
+     =========================================================================== */
+
+  --text-input-font-size: 16px;
+  --text-input-border-default: rgba(231, 231, 231, 0.3);
+  --text-input-border-focused: #000000;
+  --text-input-border-disabled: #ededed;
+  --text-input-border-error: rgba(231, 231, 231, 0.3);
+  --text-input-fill-default: rgba(231, 231, 231, 0.3);
+  --text-input-fill-disabled: #ededed;
+  --text-input-label-fill: rgba(231, 231, 231, 0.3);
+  --text-input-text-default: #595959;
+  --text-input-text-disabled: #999999;
+  --text-input-text-error: #000000;
+  --text-input-helper-text: #000000;
+
+  /* ===========================================================================
+     COMPONENT — PAGINATION
+     =========================================================================== */
+
+  --pagination-font-color: #000000;
+
+  /* ===========================================================================
+     COMPONENT — SEO CROSSLINK
+     =========================================================================== */
+
+  --seo-crosslink-border-radius: 0px;
+  --seo-crosslink-border-width: 0px;
+  --seo-crosslink-fill-default: #f3f3f3;
+  --seo-crosslink-fill-hover: #757575;
+  --seo-crosslink-fill-press: #757575;
+  --seo-crosslink-padding-horizontal: 8px;
+  --seo-crosslink-padding-vertical: 0px;
+
+  /* ===========================================================================
+     COMPONENT — FILTER & SORT
+     =========================================================================== */
+
+  --filter-sort-border-width: 2px;
+  --filter-sort-border-color: #ffffff;
+  --filter-sort-border-color-disabled: #ededed;
+
+  /* ===========================================================================
+     COMPONENT — STICKY FOOTER
+     =========================================================================== */
+
+  --sticky-footer-disabled: #ededed;
+  --sticky-footer-border-width: 2px;
+
+  /* ===========================================================================
+     COMPONENT — GLOBAL HEADER
+     =========================================================================== */
+
+  --global-header-brand-bar-bg: #000000;
+  --global-header-brand-bar-font: #999999;
+  --global-header-brand-bar-hover-bg: #000000;
+  --global-header-brand-bar-hover-font: #ffffff;
+  --global-header-brand-bar-selected-font: #ffffff;
+  --global-header-edfs-mobile-bg: #000000;
+  --global-header-edfs-mobile-border: #666666;
+  --global-header-edfs-mobile-font: #ffffff;
+  --global-header-edfs-desktop-font: #ffffff;
+  --global-header-account-icon: #ffffff;
+  --global-header-account-font: #ffffff;
+  --global-header-bag-mobile-fill: #d00000;
+  --global-header-bag-desktop-icon: #ffffff;
+  --global-header-bag-desktop-font: #000000;
+
+  /* ===========================================================================
+     COMPONENT — GLOBAL FOOTER
+     =========================================================================== */
+
+  --global-footer-background: #ffffff;
+
+  /* ===========================================================================
+     COMPONENT — MEGA NAV
+     =========================================================================== */
+
+  --mega-nav-top-padding: 16px;
+  --mega-nav-link-font-color: #757575;
+  --mega-nav-link-fill: #f3f3f3;
+  --mega-nav-link-border-width: 0px;
+
+  /* ===========================================================================
+     COMPONENT — QUICK ADD
+     =========================================================================== */
+
+  --quick-add-fill: rgba(29, 29, 29, 0.3);
+  --quick-add-hover-fill: #000000;
+  --quick-add-icon-inverse-fill: #ffffff;
+  --quick-add-font-size: 16px;
+  --quick-add-letter-spacing: 0.32px;
+
+  /* ===========================================================================
+     COMPONENT — PRODUCT
+     =========================================================================== */
+
+  --product-card-marketing-flag: #757575;
+  --product-price-strikethrough: #757575;
+  --product-price-percent-off-font: #595959;
+  --product-style-flag-font: #757575;
+  --product-image-thumbnail-border-radius: 0px;
+  --product-info-top-spacing: 30px;
+  --product-info-bottom-spacing: 24px;
+  --product-info-left-spacing: 0px;
+  --product-info-right-spacing: 0px;
+  --product-info-font-weight: 400;
+
+  /* ===========================================================================
+     COMPONENT — DROP SHADOW
+     =========================================================================== */
+
+  --drop-shadow-color: rgba(0, 0, 0, 0.08);
+  --drop-shadow-high-x: 2px;
+  --drop-shadow-high-y: 4px;
+  --drop-shadow-high-blur: 8px;
+  --drop-shadow-high-spread: 0px;
+
+  /* ===========================================================================
+     CONTENT — TYPOGRAPHY (Responsive)
+     =========================================================================== */
+
+  /* Headline */
+  --content-headline-desktop-font-size: 60px;
+  --content-headline-desktop-line-height: 64px;
+  --content-headline-desktop-letter-spacing: -1.2px;
+  --content-headline-desktop-weight: 400;
+  --content-headline-mobile-font-size: 32px;
+  --content-headline-mobile-line-height: 36px;
+  --content-headline-mobile-letter-spacing: 0px;
+  --content-headline-mobile-weight: 400;
+  --content-headline-max-font-size: 72.8px;
+  --content-headline-min-font-size: 32px;
+
+  /* Headline Alt (the only 500-weight variant) */
+  --content-headline-alt-desktop-font-size: 60px;
+  --content-headline-alt-desktop-line-height: 64px;
+  --content-headline-alt-desktop-letter-spacing: -1.2px;
+  --content-headline-alt-desktop-weight: 500;
+  --content-headline-alt-mobile-font-size: 40px;
+  --content-headline-alt-mobile-line-height: 64px;
+  --content-headline-alt-mobile-letter-spacing: 0px;
+  --content-headline-alt-mobile-weight: 500;
+  --content-headline-alt-max-font-size: 69.14px;
+  --content-headline-alt-min-font-size: 40px;
+
+  /* Product Feed Headline */
+  --content-product-feed-headline-desktop-font-size: 48px;
+  --content-product-feed-headline-desktop-line-height: 56px;
+  --content-product-feed-headline-desktop-letter-spacing: 0px;
+  --content-product-feed-headline-desktop-weight: 400;
+  --content-product-feed-headline-mobile-font-size: 64px;
+  --content-product-feed-headline-mobile-letter-spacing: 0px;
+  --content-product-feed-headline-mobile-weight: 400;
+
+  /* Subhead */
+  --content-subhead-desktop-font-size: 24px;
+  --content-subhead-desktop-line-height: 28px;
+  --content-subhead-desktop-letter-spacing: 0px;
+  --content-subhead-desktop-weight: 400;
+  --content-subhead-mobile-font-size: 20px;
+  --content-subhead-mobile-line-height: 24px;
+  --content-subhead-mobile-letter-spacing: 0.2px;
+  --content-subhead-mobile-weight: 400;
+  --content-subhead-max-font-size: 25.83px;
+  --content-subhead-min-font-size: 20px;
+
+  /* Eyebrow */
+  --content-eyebrow-desktop-font-size: 24px;
+  --content-eyebrow-desktop-line-height: 28px;
+  --content-eyebrow-desktop-letter-spacing: 0px;
+  --content-eyebrow-desktop-weight: 400;
+  --content-eyebrow-mobile-font-size: 18px;
+  --content-eyebrow-mobile-line-height: 22px;
+  --content-eyebrow-mobile-letter-spacing: 0.2px;
+  --content-eyebrow-mobile-weight: 400;
+  --content-eyebrow-max-font-size: 25.83px;
+  --content-eyebrow-min-font-size: 20px;
+
+  /* Copy */
+  --content-copy-desktop-font-size: 14px;
+  --content-copy-desktop-line-height: 18px;
+  --content-copy-desktop-letter-spacing: 0px;
+  --content-copy-desktop-weight: 400;
+  --content-copy-mobile-font-size: 14px;
+  --content-copy-mobile-line-height: 18px;
+  --content-copy-mobile-letter-spacing: 0px;
+  --content-copy-mobile-weight: 400;
+
+  /* Copy Bold */
+  --content-copy-bold-desktop-font-size: 14px;
+  --content-copy-bold-desktop-line-height: 18px;
+  --content-copy-bold-desktop-letter-spacing: 0px;
+  --content-copy-bold-desktop-weight: 500;
+  --content-copy-bold-mobile-font-size: 14px;
+  --content-copy-bold-mobile-line-height: 18px;
+  --content-copy-bold-mobile-letter-spacing: 0px;
+  --content-copy-bold-mobile-weight: 500;
+
+  /* Details */
+  --content-details-font-size: 10px;
+  --content-details-letter-spacing: 0.2px;
+  --content-details-max-font-size: 10px;
+  --content-details-min-font-size: 10px;
+
+  /* Media Card Headline */
+  --content-media-card-headline-font-weight: 400;
+  --content-media-card-headline-desktop-font-size: 24px;
+  --content-media-card-headline-desktop-letter-spacing: 0px;
+  --content-media-card-headline-mobile-font-size: 20px;
+  --content-media-card-headline-mobile-letter-spacing: 0.2px;
+
+  /* ===========================================================================
+     CONTENT — BUTTON
+     =========================================================================== */
+
+  --content-button-border-radius: 0px;
+  --content-button-padding-horizontal: 12px;
+  --content-button-padding-vertical: 12px;
+  --content-button-solid-font-size: 10px;
+  --content-button-solid-letter-spacing: 0.2px;
+  --content-button-solid-font-weight: 400;
+  --content-button-solid-border-radius: 0px;
+  --content-button-solid-min-width: 0px;
+  --content-button-solid-max-width: 800px;
+  --content-button-text-font-size: 10px;
+  --content-button-text-letter-spacing: 0.2px;
+  --content-button-text-font-weight: 400;
+  --content-button-dark-fill: #000000;
+  --content-button-dark-hover: #595959;
+  --content-button-light-fill: #ffffff;
+  --content-button-light-hover: #ededed;
+
+  /* ===========================================================================
+     CONTENT — COLOR
+     =========================================================================== */
+
+  --content-color-type-accent: #000000;
+  --content-color-fill-dark: #000000;
+  --content-color-fill-light: #ededed;
+  --content-color-border-default: #000000;
+
+  /* ===========================================================================
+     CONTENT — LAYOUT
+     =========================================================================== */
+
+  --content-spotlight-max-width: 900px;
+  --content-spotlight-desktop-padding-h: 64px;
+  --content-spotlight-desktop-padding-v: 32px;
+  --content-spotlight-mobile-padding-h: 16px;
+  --content-spotlight-mobile-padding-v: 16px;
+  --content-wayfinding-desktop-gutter: 32px;
+  --content-wayfinding-mobile-gutter: 16px;
+  --content-wayfinding-desktop-padding-h: 64px;
+  --content-wayfinding-desktop-padding-v: 32px;
+  --content-wayfinding-mobile-padding-h: 16px;
+  --content-wayfinding-mobile-padding-v: 12px;
+  --content-volume-control-border-radius: 0px;
+
+  /* ===========================================================================
+     STYLE — TEXT PRESETS
+     =========================================================================== */
+
+  /* Button Text */
+  --text-button-font-size: 16px;
+  --text-button-font-weight: 400;
+
+  /* Caption */
+  --text-caption-font-size: 10px;
+  --text-caption-font-weight: 400;
+
+  /* Card */
+  --text-card-font-size: 16px;
+  --text-card-letter-spacing: 0.32px;
+
+  /* Dialog Header */
+  --text-dialog-header-font-size: 16px;
+  --text-dialog-header-letter-spacing: 0.32px;
+
+  /* Header */
+  --text-header-font-size: 16px;
+  --text-header-letter-spacing: 0.32px;
+  --text-header-font-weight: 400;
+
+  /* Subhead */
+  --text-subhead-font-size: 12px;
+  --text-subhead-letter-spacing: 0.24px;
+
+  /* Title Small */
+  --text-title-small-font-size: 20px;
+  --text-title-small-letter-spacing: 0.2px;
+
+  /* Title Medium */
+  --text-title-medium-font-size: 24px;
+
+  /* Link Regular */
+  --text-link-regular-font-size: 16px;
+  --text-link-regular-font-weight: 400;
+
+  /* Link Small */
+  --text-link-small-font-weight: 400;
+
+  /* Price */
+  --text-price-large-font-size: 16px;
+  --text-price-large-letter-spacing: 0.32px;
+  --text-price-large-font-weight: 400;
+  --text-price-small-font-size: 16px;
+  --text-price-small-letter-spacing: 0.32px;
+  --text-price-small-font-weight: 400;
+  --text-price-percent-off-font-size: 16px;
+  --text-price-percent-off-letter-spacing: 0.32px;
+  --text-price-percent-off-font-weight: 400;
+
+  /* Selector */
+  --text-selector-header-font-size: 16px;
+  --text-selector-header-letter-spacing: 0.32px;
+  --text-selector-label-font-size: 16px;
+  --text-selector-label-letter-spacing: 0.32px;
+  --text-selector-label-selected-font-weight: 400;
+  --text-selector-header-tile-font-size: 16px;
+  --text-selector-header-tile-letter-spacing: 0.32px;
+  --text-selector-header-tile-font-weight: 400;
+
+  /* Merchandising */
+  --text-merchandising-badge-font-size: 12px;
+  --text-merchandising-badge-letter-spacing: 0.24px;
+  --text-merchandising-marketing-flag-font-size: 16px;
+  --text-merchandising-marketing-flag-letter-spacing: 0.32px;
+
+  /* Count */
+  --text-count-font-size: 12px;
+
+  /* SEO Crosslink */
+  --text-seo-crosslink-font-size: 16px;
+
+  /* Input / Search */
+  --text-input-search-font-size: 16px;
+  --text-input-search-letter-spacing: 0.32px;
+
+  /* Mega Nav */
+  --text-mega-nav-font-size: 16px;
+  --text-mega-nav-letter-spacing: 0.32px;
+  --text-mega-nav-font-weight: 400;
+  --text-mega-nav-category-header-font-size: 16px;
+  --text-mega-nav-category-header-letter-spacing: 0.32px;
+  --text-mega-nav-category-header-font-weight: 400;
+  --text-mega-nav-department-link-font-size: 16px;
+  --text-mega-nav-department-link-letter-spacing: 0.32px;
+  --text-mega-nav-department-link-font-weight: 400;
+
+  /* Hamburger Nav */
+  --text-hamburger-nav-title-font-size: 20px;
+  --text-hamburger-nav-title-letter-spacing: 0.2px;
+  --text-hamburger-nav-title-font-weight: 400;
+  --text-hamburger-nav-subtitle-font-size: 12px;
+  --text-hamburger-nav-subtitle-letter-spacing: 0.24px;
+  --text-hamburger-nav-subtitle-font-weight: 400;
+  --text-hamburger-nav-nav-title-font-size: 16px;
+  --text-hamburger-nav-nav-title-letter-spacing: 0.32px;
+  --text-hamburger-nav-nav-title-font-weight: 400;
+
+  /* Global Header */
+  --text-global-header-brand-bar-font-size: 10px;
+  --text-global-header-brand-bar-letter-spacing: 0.2px;
+  --text-global-header-brand-bar-font-weight: 400;
+  --text-global-header-edfs-mobile-font-size: 10px;
+  --text-global-header-edfs-mobile-letter-spacing: 0.2px;
+  --text-global-header-bag-mobile-font-size: 10px;
+
+  /* Global Footer */
+  --text-global-footer-links-font-size: 16px;
+  --text-global-footer-links-letter-spacing: 0.32px;
+  --text-global-footer-nav-header-font-size: 16px;
+  --text-global-footer-nav-header-letter-spacing: 0.32px;
+  --text-global-footer-title-font-weight: 400;
+
+  /* Global Header Copy (Content) */
+  --content-global-header-copy-font-size: 12px;
+  --content-global-header-copy-letter-spacing: 0.24px;
+
+  /* Content Font Letter Spacing */
+  --content-font-letter-spacing--25: -0.25px;
+  --content-font-letter-spacing-0: 0px;
+  --content-font-letter-spacing-50: 0.5px;
+  --content-font-letter-spacing-80: 0.8px;
+  --content-font-letter-spacing-100: 1px;
+  --content-font-letter-spacing-200: 2px;
+}

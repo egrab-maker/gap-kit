@@ -1,0 +1,56 @@
+/* =============================================================================
+ * COMPONENT — BREADCRUMB
+ * Horizontal navigation trail showing page hierarchy
+ * ============================================================================= */
+
+.gap-breadcrumb {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-utk-l, 16px) 0;
+  padding-left: var(--breadcrumb-horizontal-padding, 0px);
+  width: 100%;
+}
+
+.gap-breadcrumb-list {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs, 4px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gap-breadcrumb-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs, 4px);
+}
+
+.gap-breadcrumb-separator {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--font-size-0, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--font-letter-spacing-0, 0.32px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  white-space: nowrap;
+}
+
+.gap-breadcrumb-link {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-link-regular-font-size, 16px);
+  font-weight: var(--text-link-regular-font-weight, 400);
+  letter-spacing: var(--font-letter-spacing-0, 0.32px);
+  line-height: normal;
+  color: var(--color-type-link, #031ba1);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.gap-breadcrumb-link:hover {
+  text-decoration: none;
+}
+
+.gap-breadcrumb-link--current {
+  text-decoration: none;
+}

@@ -1,0 +1,85 @@
+/* =============================================================================
+ * COMPONENT — SELECTOR SWATCH
+ * Circular color swatches for product color selection
+ * ============================================================================= */
+
+.gap-swatch {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-2xs, 4px);
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+.gap-swatch-ring {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: var(--spacing-2xs, 4px);
+  border-radius: 0;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+}
+
+.gap-swatch--active .gap-swatch-ring {
+  border-width: 1px;
+  border-color: var(--color-border-accent, #031ba1);
+}
+
+.gap-swatch--active.gap-swatch--focused .gap-swatch-ring {
+  border-width: 2px;
+  border-color: var(--color-border-accent, #031ba1);
+  padding: 3px;
+}
+
+.gap-swatch-circle {
+  position: relative;
+  border-radius: 0;
+  border: var(--border-width-1, 1px) solid var(--color-border-subtle, #ccc);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Sizes — inner circle diameter */
+.gap-swatch--xl .gap-swatch-circle { width: 36px; height: 36px; }
+.gap-swatch--lg .gap-swatch-circle { width: 32px; height: 32px; }
+.gap-swatch--md .gap-swatch-circle { width: 28px; height: 28px; }
+.gap-swatch--sm .gap-swatch-circle { width: 24px; height: 24px; }
+.gap-swatch--xs .gap-swatch-circle { width: 20px; height: 20px; }
+
+/* Unavailable slash */
+.gap-swatch-slash {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to top right,
+    transparent calc(50% - 1px),
+    #000 calc(50% - 1px),
+    #000 calc(50% + 1px),
+    transparent calc(50% + 1px)
+  );
+}
+
+.gap-swatch-label {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--font-size--2, 10px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--font-letter-spacing--2, 0.2px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  text-align: center;
+  width: 60px;
+}
+
+.gap-swatch-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-utk-s, 8px);
+  align-items: flex-start;
+}

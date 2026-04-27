@@ -1,0 +1,104 @@
+/* =============================================================================
+ * COMPONENT — NOTIFICATION
+ * Banner and inline notification messages (info, warning, success, error)
+ * ============================================================================= */
+
+.gap-notification {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  overflow: hidden;
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-caption-font-size, 10px);
+  font-weight: var(--text-caption-font-weight, 400);
+  letter-spacing: var(--font-letter-spacing--2, 0.2px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+}
+
+/* Layout — banner */
+.gap-notification--banner {
+  gap: var(--spacing-utk-l, 16px);
+  padding: var(--spacing-utk-l, 16px);
+}
+
+/* Layout — inline (compact) */
+.gap-notification--inline {
+  gap: var(--spacing-utk-s, 8px);
+  padding: var(--spacing-utk-s, 8px);
+}
+
+/* Layout — bare (text only, no background) */
+.gap-notification--bare {
+  gap: 0;
+  padding: var(--spacing-utk-s, 8px);
+}
+
+/* Type backgrounds — banner & inline */
+.gap-notification--warning:not(.gap-notification--bare) {
+  background-color: var(--color-background-warning, #fffbe3);
+}
+
+.gap-notification--success:not(.gap-notification--bare) {
+  background-color: var(--color-background-success, #edf8ed);
+}
+
+.gap-notification--error:not(.gap-notification--bare) {
+  background-color: var(--color-background-error, #fff9f9);
+}
+
+/* Info has no background in Gap 1.0.0 */
+.gap-notification--info:not(.gap-notification--bare) {
+  background-color: transparent;
+}
+
+/* Icon colors by type */
+.gap-notification--info .gap-notification-icon {
+  color: var(--color-type-primary, #000);
+}
+
+.gap-notification--warning .gap-notification-icon {
+  color: var(--color-type-warning, #e7a32e);
+}
+
+.gap-notification--success .gap-notification-icon {
+  color: var(--color-type-success, #13560e);
+}
+
+.gap-notification--error .gap-notification-icon {
+  color: var(--color-type-error, #d00000);
+}
+
+.gap-notification-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-start;
+}
+
+.gap-notification-content {
+  flex: 1 0 0;
+  min-width: 0;
+}
+
+/* Bare text color overrides */
+.gap-notification--bare.gap-notification--error .gap-notification-content {
+  color: var(--color-type-error, #d00000);
+}
+
+.gap-notification--bare.gap-notification--success .gap-notification-content {
+  color: var(--color-type-success, #13560e);
+}
+
+.gap-notification-close {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--color-type-primary, #000);
+}

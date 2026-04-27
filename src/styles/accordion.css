@@ -1,0 +1,91 @@
+/* =============================================================================
+ * COMPONENT — ACCORDION
+ * Vertically stacked expandable/collapsible sections
+ * ============================================================================= */
+
+.gap-accordion {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.gap-accordion-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-l, 24px);
+  padding-bottom: var(--spacing-l, 24px);
+  width: 100%;
+}
+
+.gap-accordion-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-s, 8px);
+  width: 100%;
+}
+
+.gap-accordion-trigger {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-utk-s, 8px);
+  width: 100%;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+}
+
+.gap-accordion-title-group {
+  display: flex;
+  flex: 1 0 0;
+  align-items: center;
+  gap: var(--spacing-xs, 4px);
+}
+
+.gap-accordion-title {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-header-font-size, 16px);
+  font-weight: var(--font-weight-base-heavier, 700);
+  letter-spacing: var(--text-subhead-letter-spacing, 0.28px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  white-space: nowrap;
+}
+
+.gap-accordion-count {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-header-font-size, 16px);
+  font-weight: var(--font-weight-base-heavier, 700);
+  letter-spacing: var(--text-subhead-letter-spacing, 0.28px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  white-space: nowrap;
+}
+
+.gap-accordion-chevron {
+  flex-shrink: 0;
+  color: var(--color-type-primary, #000);
+  transition: transform 0.2s ease;
+}
+
+.gap-accordion-chevron--up {
+  transform: rotate(180deg);
+}
+
+.gap-accordion-subtitle {
+  padding-right: var(--spacing-m, 16px);
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-subhead-font-size, 14px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--text-subhead-letter-spacing, 0.28px);
+  line-height: normal;
+  color: var(--color-type-secondary, #595959);
+}
+
+.gap-accordion-content {
+  width: 100%;
+}

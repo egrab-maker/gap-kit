@@ -1,0 +1,75 @@
+/* =============================================================================
+ * COMPONENT — HANDLE
+ * Circular drag thumb for sliders / range controls
+ * Sizes: large (24px), small (20px)
+ * ============================================================================= */
+
+.gap-handle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+}
+
+.gap-handle:active {
+  cursor: grabbing;
+}
+
+.gap-handle--large {
+  width: 24px;
+  height: 24px;
+}
+
+.gap-handle--small {
+  width: 20px;
+  height: 20px;
+}
+
+.gap-handle-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 100px;
+  background: transparent;
+  transition: width 0.15s ease, height 0.15s ease, background-color 0.15s ease;
+  pointer-events: none;
+}
+
+.gap-handle:hover .gap-handle-ring {
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-fill-handle-hover, #757575);
+  opacity: 0.3;
+}
+
+.gap-handle:active .gap-handle-ring {
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-fill-handle-hover, #757575);
+  opacity: 0.5;
+}
+
+.gap-handle-thumb {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background-color: #fff;
+  box-shadow: var(--shadow-high, 2px 4px 8px rgba(0, 0, 0, 0.08));
+  pointer-events: none;
+}
+
+.gap-handle--large .gap-handle-thumb {
+  width: 24px;
+  height: 24px;
+}
+
+.gap-handle--small .gap-handle-thumb {
+  width: 20px;
+  height: 20px;
+}

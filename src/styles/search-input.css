@@ -1,0 +1,92 @@
+/* =============================================================================
+ * TEMPLATE — SEARCH INPUT
+ * Header search bar with clear action, divider, and search icon
+ * ============================================================================= */
+
+.gap-search-input {
+  display: flex;
+  align-items: center;
+  min-width: 228px;
+  width: 270px;
+  height: 32px;
+  background-color: var(--search-input-background, rgba(231, 231, 231, 0.3));
+  border-bottom: var(--border-width-default, 1px) solid
+    var(--search-input-border-color, rgba(231, 231, 231, 0.3));
+  box-sizing: border-box;
+}
+
+.gap-search-input--active {
+  border-bottom-color: var(--search-cursor-color, #031ba1);
+}
+
+.gap-search-input-field {
+  flex: 1 0 0;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-input-search-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--text-input-search-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  caret-color: var(--search-cursor-color, #031ba1);
+  outline: none;
+}
+
+.gap-search-input-field::placeholder {
+  color: var(--color-type-primary, #000);
+}
+
+.gap-search-input--active .gap-search-input-field::placeholder {
+  color: var(--search-text-color, #000);
+  opacity: 0.4;
+}
+
+.gap-search-input-field::-webkit-search-cancel-button {
+  display: none;
+}
+
+.gap-search-input-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-utk-s, 8px);
+  flex-shrink: 0;
+}
+
+.gap-search-input-clear {
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--font-size--2, 10px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--font-letter-spacing--2, 0.2px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.gap-search-input-divider {
+  display: block;
+  width: 1px;
+  height: 20px;
+  background-color: var(--color-border-default, #ededed);
+  flex-shrink: 0;
+}
+
+.gap-search-input-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--color-type-primary, #000);
+  cursor: pointer;
+  flex-shrink: 0;
+}

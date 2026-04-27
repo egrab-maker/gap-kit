@@ -1,0 +1,20 @@
+/* =============================================================================
+ * COMPONENT — DIVIDER
+ * Variants: default (dark), subtle (light)
+ * ============================================================================= */
+
+.gap-divider {
+  width: 100%;
+  border: none;
+  border-top-style: solid;
+  border-top-width: var(--divider-border-width, 2px);
+  margin: 0;
+}
+
+.gap-divider--default {
+  border-top-color: var(--divider-color, #595959);
+}
+
+.gap-divider--subtle {
+  border-top-color: var(--color-border-subtle, #ccc);
+}

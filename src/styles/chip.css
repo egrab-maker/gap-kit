@@ -1,0 +1,117 @@
+/* =============================================================================
+ * COMPONENT — CHIP
+ * Removable filter tag with optional color swatch
+ * ============================================================================= */
+
+.gap-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-utk-s, 8px);
+  min-height: 32px;
+  min-width: 48px;
+  padding: var(--spacing-utk-s, 8px) var(--spacing-utk-m, 12px);
+  background-color: var(--chips-default, rgba(231, 231, 231, 0.3));
+  border: 0px solid var(--chips-default-border-color, rgba(231, 231, 231, 0.3));
+  border-radius: var(--chips-border-radius, 0px);
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.gap-chip:hover {
+  border-width: var(--border-width-1, 1px);
+  border-color: var(--chips-hover-border, rgba(231, 231, 231, 0.3));
+  padding: calc(var(--spacing-utk-s, 8px) - 1px) calc(var(--spacing-utk-m, 12px) - 1px);
+}
+
+.gap-chip:focus-within {
+  background-color: var(--chips-focused, #ccc);
+  border-width: var(--border-width-1, 1px);
+  border-color: var(--chips-hover-border, rgba(231, 231, 231, 0.3));
+  padding: calc(var(--spacing-utk-s, 8px) - 1px) calc(var(--spacing-utk-m, 12px) - 1px);
+}
+
+.gap-chip:active {
+  background-color: var(--chips-active, #afafaf);
+}
+
+.gap-chip-swatch {
+  display: block;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+}
+
+.gap-chip-label {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: 16px;
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--font-letter-spacing--1, 0.24px);
+  line-height: normal;
+  color: var(--chips-font-color, #031ba1);
+  white-space: nowrap;
+}
+
+.gap-chip-dismiss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--chips-icon-color, #031ba1);
+}
+
+.gap-chip-dismiss:focus-visible {
+  outline: var(--border-width-2-focus, 2px) solid var(--color-border-accent, #031ba1);
+  outline-offset: 2px;
+}
+
+.gap-chip-dismiss-icon {
+  width: 9px;
+  height: 9px;
+}
+
+/* — ChipGroup — */
+
+.gap-chip-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-utk-m, 12px);
+  align-items: flex-start;
+}
+
+.gap-chip-group-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-bottom: var(--border-width-1, 1px) solid var(--chips-link-color, #000);
+  background: none;
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-link-regular-font-size, 16px);
+  font-weight: var(--text-link-regular-font-weight, 400);
+  letter-spacing: var(--font-letter-spacing-0, 0.32px);
+  line-height: normal;
+  color: var(--chips-link-color, #000);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.gap-chip-group-clear:hover {
+  opacity: 0.7;
+}
+
+.gap-chip-group-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 8px;
+  align-items: center;
+}

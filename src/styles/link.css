@@ -1,0 +1,61 @@
+/* =============================================================================
+ * COMPONENT — LINK
+ * Variants: inline (underlined, blue), subtle (no underline, gray)
+ * ============================================================================= */
+
+.gap-link {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-link-regular-font-size, 16px);
+  font-weight: var(--text-link-regular-font-weight, 400);
+  letter-spacing: var(--font-letter-spacing-0, 0.32px);
+  line-height: normal;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+  border-bottom-style: solid;
+  border-bottom-width: 0px;
+}
+
+/* — Inline: underlined blue link — */
+
+.gap-link--inline {
+  color: var(--color-type-link, #031ba1);
+  border-bottom-width: var(--border-width-1, 1px);
+  border-bottom-color: var(--color-type-link, #031ba1);
+}
+
+.gap-link--inline:hover,
+.gap-link--inline:active {
+  color: var(--link-hover, #031ba1);
+  border-bottom-color: var(--link-hover, #031ba1);
+}
+
+.gap-link--inline:visited {
+  color: var(--color-type-visited, #757575);
+  border-bottom-color: var(--color-type-visited, #757575);
+}
+
+/* — Subtle: no underline, gray text — */
+
+.gap-link--subtle {
+  color: var(--color-type-subtle, #757575);
+  border-bottom-width: 0px;
+  border-bottom-color: transparent;
+}
+
+.gap-link--subtle:hover,
+.gap-link--subtle:active {
+  color: var(--link-hover, #031ba1);
+  border-bottom-width: var(--border-width-1, 1px);
+  border-bottom-color: var(--link-hover, #031ba1);
+}
+
+.gap-link--subtle:visited {
+  color: var(--color-type-visited, #757575);
+}
+
+/* Focus */
+.gap-link:focus-visible {
+  outline: var(--border-width-2-focus, 2px) solid var(--color-border-accent, #031ba1);
+  outline-offset: 2px;
+}

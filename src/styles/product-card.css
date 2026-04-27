@@ -1,0 +1,176 @@
+/* =============================================================================
+ * TEMPLATE — PRODUCT CARD
+ * Product listing card with image, swatches, pricing, and rating
+ * ============================================================================= */
+
+.gap-product-card {
+  display: flex;
+  position: relative;
+}
+
+.gap-product-card--default {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-utk-m, 12px);
+  width: 220px;
+}
+
+.gap-product-card--mini {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--spacing-utk-m, 12px);
+  width: 326px;
+}
+
+.gap-product-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 136 / 181;
+  border-radius: var(--product-image-thumbnail-border-radius, 0px);
+  overflow: hidden;
+}
+
+.gap-product-card-media--mini {
+  width: 60px;
+  height: 80px;
+  aspect-ratio: auto;
+  flex-shrink: 0;
+  border-radius: var(--border-radius-curved-m, 6px);
+}
+
+.gap-product-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gap-product-card-placeholder {
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-gray-3, #e7e7e7);
+}
+
+.gap-product-card-badge {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--badge-padding-y, 4px) var(--badge-padding-x, 4px);
+  background-color: var(--badge-fill, #fff);
+  border-radius: var(--badge-border-radius, 0px);
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-merchandising-badge-font-size, 12px);
+  font-weight: var(--badge-font-weight, 400);
+  letter-spacing: var(--text-merchandising-badge-letter-spacing, 0.24px);
+  line-height: normal;
+  color: var(--badge-font-color, #000);
+  white-space: nowrap;
+}
+
+.gap-product-card-color-count {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-card-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--text-card-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--color-type-secondary, #757575);
+}
+
+.gap-product-card-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-utk-s, 8px);
+  width: 100%;
+}
+
+.gap-product-card-mini-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-utk-s, 8px);
+  flex: 1 1 0;
+}
+
+.gap-product-card-name {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-card-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--text-card-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--color-type-neutral, #595959);
+}
+
+.gap-product-card-price-stacked {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-utk-2xs, 4px);
+  align-items: flex-start;
+}
+
+.gap-product-card-price-inline {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-utk-2xs, 4px);
+}
+
+.gap-product-card-original-price {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-price-small-strikethrough-font-size, 16px);
+  font-weight: var(--text-price-small-strikethrough-font-weight, 400);
+  letter-spacing: var(--text-price-small-strikethrough-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--product-price-strikethrough, #757575);
+  text-decoration: line-through;
+}
+
+.gap-product-card-discount {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-price-percent-off-font-size, 16px);
+  font-weight: var(--text-price-percent-off-font-weight, 400);
+  letter-spacing: var(--text-price-percent-off-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--product-price-percent-off-font, #595959);
+}
+
+.gap-product-card-sale-price {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-price-small-font-size, 16px);
+  font-weight: var(--text-price-small-font-weight, 400);
+  letter-spacing: var(--text-price-small-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--color-type-sale, #d00000);
+}
+
+.gap-product-card-flag {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-merchandising-marketing-flag-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--text-merchandising-marketing-flag-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--product-card-marketing-flag, #757575);
+}
+
+.gap-product-card-rating {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-utk-2xs, 4px);
+}
+
+.gap-product-card-stars {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs, 4px);
+  color: var(--color-type-primary, #000);
+}
+
+.gap-product-card-review-count {
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--font-size--2, 10px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--font-letter-spacing--2, 0.2px);
+  line-height: normal;
+  color: var(--color-type-link, #000);
+  text-decoration: underline;
+}

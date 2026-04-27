@@ -1,0 +1,109 @@
+/* =============================================================================
+ * COMPONENT — SELECTOR
+ * Pill-shaped option buttons for size/attribute selection
+ * ============================================================================= */
+
+.gap-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-utk-s, 8px);
+}
+
+.gap-selector-pill {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: var(--spacing-utk-s, 8px) var(--spacing-utk-m, 12px);
+  border: var(--selector-size-border-width, 2px) solid
+    var(--selector-size-border-default, #ccc);
+  border-radius: var(--selector-border-radius, 0px);
+  background-color: var(--selector-size-available-default, #fff);
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--selector-size-font-size, 16px);
+  font-weight: var(--font-weight-base, 400);
+  letter-spacing: var(--text-selector-label-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--selector-size-font-default, #000);
+  cursor: pointer;
+  box-sizing: border-box;
+  text-align: center;
+  overflow: hidden;
+}
+
+.gap-selector-pill--selected {
+  border-color: var(--selector-size-border-selected, #000);
+  background-color: var(--selector-size-available-selected, #fff);
+  color: var(--selector-size-font-selected, #000);
+  font-weight: var(--text-selector-label-selected-font-weight, 400);
+}
+
+.gap-selector-pill:hover:not(.gap-selector-pill--disabled):not(.gap-selector-pill--unavailable) {
+  border-color: var(--selector-size-border-hover, #000);
+  background-color: var(--selector-size-available-hover, #fff);
+  color: var(--selector-size-font-hover, #000);
+}
+
+.gap-selector-pill--disabled {
+  border-color: var(--selector-size-border-disabled, #ededed);
+  background-color: var(--selector-size-unavailable-disabled, #ededed);
+  color: var(--selector-size-font-disabled, #757575);
+  cursor: not-allowed;
+}
+
+.gap-selector-pill--unavailable {
+  background-color: var(--selector-size-unavailable-default, #fff);
+  border-color: var(--selector-size-border-default, #ccc);
+  color: var(--selector-size-font-default, #000);
+  cursor: pointer;
+}
+
+.gap-selector-slash {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 141%;
+  background-color: #000;
+  transform: translateX(-50%) rotate(45deg);
+  transform-origin: top center;
+  pointer-events: none;
+}
+
+/* Selector Group */
+.gap-selector-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-utk-s, 8px);
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gap-selector-group-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs, 4px);
+  font-family: var(--font-family-base, "Gap Sans", sans-serif);
+  font-size: var(--text-selector-header-font-size, 16px);
+  font-weight: var(--font-weight-base-heavier, 400);
+  letter-spacing: var(--text-selector-header-letter-spacing, 0.32px);
+  line-height: normal;
+  color: var(--color-type-primary, #000);
+}
+
+.gap-selector-group-title {
+  font-weight: var(--font-weight-base-heavier, 400);
+}
+
+.gap-selector-group-selected {
+  font-weight: var(--font-weight-base, 400);
+}
+
+.gap-selector-group-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-utk-s, 8px);
+}
